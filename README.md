@@ -1,3 +1,5 @@
+> **Updated Flagship Version / Обновлённая единая версия:** This prototype has been upgraded and unified into **[CreditPulse Desktop v2.2.0 — Pro Edition](https://github.com/odilovsarvarbek2003-max/creditpulse-desktop)** — offline Windows `.exe`, **ROC-AUC = 0.8803**, SHAP explainability, DuckDB SQL reconciliation, 10,000-scenario Monte Carlo stress test, Excel export, PDF Memo, and UZ/RU/EN interface.
+
 # Credit Scoring Prototype
 
 Базовый прототип модели кредитного скоринга на открытых данных для проверки гипотез оценки кредитного риска.
